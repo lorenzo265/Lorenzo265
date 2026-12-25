@@ -3,7 +3,7 @@
 Computer Science student at UniLasalle Canoas (expected 12/2028) and Global Tax Automation intern at Dell Technologies. I build custom solutions for real problems with Python, TypeScript, Playwright and AI agents.
 
 **Custom solutions at Dell Technologies** (internal projects, no public code)
-- **InvoiceVerdict:** reads outbound invoices and checks them against predefined rules to decide whether each one is correct. Rules do the heavy lifting and AI agents are used only where they add value. Built for a Europe-wide problem, designed to go global.
+- **InvoiceAnalysis:** reads outbound invoices and checks them against predefined rules to decide whether each one is correct. Rules do the heavy lifting and AI agents are used only where they add value. Built for a Europe-wide problem, designed to go global.
 - **Process automation:** Python and Playwright automation that removes repetitive manual steps from tax and order processes.
 
 **Public projects**
